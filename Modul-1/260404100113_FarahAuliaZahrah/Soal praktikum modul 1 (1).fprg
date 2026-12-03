@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Soal no.1 praktikum Alpro"/>
+        <attribute name="authors" value="ThinkPad"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-29 06:00:48 PM"/>
+        <attribute name="created" value="VGhpbmtQYWQ7RkFSQUhBWjsyMDI2LTA5LTI5OzEwOjEzOjEyIEFNOzI1NjM="/>
+        <attribute name="edited" value="VGhpbmtQYWQ7RkFSQUhBWjsyMDI2LTA5LTI5OzA2OjAwOjQ4IFBNOzE7MjY5Ng=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="jumlahbuku, hargabuku, totalbuku, jumlahpulpen, hargapulpen, totalpulpen, jumlahflashdisk, hargaflashdisk, totalflashdisk, totalsebelumdiskon, diskon, hargasetelahdiskon, pajak, totalpembayaran, uangdibayar, uangkembalian" type="Real" array="False" size=""/>
+            <output expression="&quot;Masukkan jumlah buku&quot;" newline="True"/>
+            <input variable="jumlahbuku"/>
+            <output expression="&quot;Masukkan harga buku&quot;" newline="True"/>
+            <input variable="hargabuku"/>
+            <assign variable="totalbuku" expression="jumlahbuku * hargabuku"/>
+            <output expression="&quot;Total harga buku:&quot; &amp; totalbuku" newline="True"/>
+            <output expression="&quot;Masukkan jumlah pulpen&quot;" newline="True"/>
+            <input variable="jumlahpulpen"/>
+            <output expression="&quot;Masukkan harga pulpen&quot;" newline="True"/>
+            <input variable="hargapulpen"/>
+            <assign variable="totalpulpen" expression="jumlahpulpen * hargapulpen"/>
+            <output expression="&quot;Total harga pulpen:&quot; &amp; totalpulpen" newline="True"/>
+            <output expression="&quot;Masukkan jumlah flashdisk&quot;" newline="True"/>
+            <input variable="jumlahflashdisk"/>
+            <output expression="&quot;Masukkan harga flashdisk&quot;" newline="True"/>
+            <input variable="hargaflashdisk"/>
+            <assign variable="totalflashdisk" expression="jumlahflashdisk * hargaflashdisk"/>
+            <output expression="&quot;Total harga flashdisk:&quot; &amp; totalflashdisk" newline="True"/>
+            <assign variable="totalsebelumdiskon" expression="totalbuku + totalpulpen + totalflashdisk"/>
+            <output expression="&quot;Total belanja sebelum diskon:&quot; &amp; totalsebelumdiskon" newline="True"/>
+            <assign variable="diskon" expression="totalsebelumdiskon * 0.10"/>
+            <output expression="&quot;Besarnya diskon:&quot; &amp; diskon" newline="True"/>
+            <assign variable="hargasetelahdiskon" expression="totalsebelumdiskon - diskon"/>
+            <output expression="&quot;Harga barang setelah diskon:&quot; &amp; hargasetelahdiskon" newline="True"/>
+            <assign variable="pajak" expression="hargasetelahdiskon * 0.11"/>
+            <output expression="&quot;Besarnya pajak:&quot; &amp; pajak" newline="True"/>
+            <assign variable="totalpembayaran" expression="hargasetelahdiskon + pajak"/>
+            <output expression="&quot;Total pembayaran setelah pajak:&quot; &amp; totalpembayaran" newline="True"/>
+            <output expression="&quot;Masukkan jumlah uang yang dibayarkan&quot;" newline="True"/>
+            <input variable="uangdibayar"/>
+            <assign variable="uangkembalian" expression="uangdibayar - totalpembayaran"/>
+            <output expression="&quot;Uang kembalian:&quot; &amp; uangkembalian" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
